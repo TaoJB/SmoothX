@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>aniso</key>
+	<string>⚠️ 16x anisotropy</string>
+	<key>aniso_d</key>
+	<string>Heavier GPU, more heat</string>
+	<key>appleThermal</key>
+	<string>Follow Apple thermal state</string>
+	<key>appleThermal_d</key>
+	<string>Serious stops danger items</string>
+	<key>autoLock</key>
+	<string>Always allow auto-lock</string>
+	<key>autoLock_d</key>
+	<string>Overrides stay awake</string>
+	<key>awake</key>
+	<string>Stay awake</string>
+	<key>awake_d</key>
+	<string>No auto-lock</string>
+	<key>boostGCD</key>
+	<string>⚠️ Boost GCD queues</string>
+	<key>boostGCD_d</key>
+	<string>Ignores app CPU priorities</string>
+	<key>boostQueues</key>
+	<string>⚠️ Boost tasks</string>
+	<key>boostQueues_d</key>
+	<string>More CPU, heat</string>
+	<key>callSafe</key>
+	<string>Call safety</string>
+	<key>callSafe_d</key>
+	<string>While a call is active, turns off danger switches -- no need to push graphics when you're not gaming.</string>
+	<key>cancel</key>
+	<string>Cancel</string>
+	<key>cap30</key>
+	<string>Cap 30 FPS</string>
+	<key>cap30_d</key>
+	<string>Cooler, saves battery</string>
+	<key>chargeSafe</key>
+	<string>Charging safety</string>
+	<key>chargeSafe_d</key>
+	<string>Charging stops danger items</string>
+	<key>confirm_phrase</key>
+	<string>I UNDERSTAND THE RISK</string>
+	<key>continuous</key>
+	<string>⚠️ Continuous Metal</string>
+	<key>continuous_d</key>
+	<string>Heat and drain</string>
+	<key>coolState</key>
+	<string>Report cool</string>
+	<key>coolState_d</key>
+	<string>Apps keep full graphics</string>
+	<key>customHz</key>
+	<string>Custom Hz</string>
+	<key>customHz_d</key>
+	<string>Overrides the choice above, 30-120. Does not change a 60Hz panel.</string>
+	<key>danger</key>
+	<string>⚠️ Danger</string>
+	<key>dimHot</key>
+	<string>Dim when hot</string>
+	<key>dimHot_d</key>
+	<string>Lowers to 40%</string>
+	<key>enabled</key>
+	<string>Enable SmoothX</string>
+	<key>enabled_d</key>
+	<string>Master switch</string>
+	<key>expert</key>
+	<string>⛔ Expert FPS lock</string>
+	<key>expert_d</key>
+	<string>Do NOT touch unless you are an expert. Tap again to turn off.</string>
+	<key>expert_off</key>
+	<string>Expert mode is off.</string>
+	<key>faceDownSafe</key>
+	<string>Face-down safety</string>
+	<key>faceDownSafe_d</key>
+	<string>When the phone is lying screen-down on a surface (worse heat dissipation), turns off danger switches.</string>
+	<key>fastAnim</key>
+	<string>Fast animations</string>
+	<key>fastAnim_d</key>
+	<string>1.6x faster</string>
+	<key>fastScroll</key>
+	<string>Quick scroll stop</string>
+	<key>fastScroll_d</key>
+	<string>Stops sooner</string>
+	<key>fastWindow</key>
+	<string>⚠️ 2x window speed</string>
+	<key>fastWindow_d</key>
+	<string>May break video, games</string>
+	<key>force60</key>
+	<string>Force 60 FPS</string>
+	<key>force60_d</key>
+	<string>Heat and drain</string>
+	<key>forceHDR</key>
+	<string>⚠️ Force HDR/wide gamut</string>
+	<key>forceHDR_d</key>
+	<string>Forces the Metal layer into HDR/wide-gamut rendering even when the app didn't ask for it. Noticeably heavier on the GPU and display controller.</string>
+	<key>guard</key>
+	<string>Heat guard</string>
+	<key>guard_d</key>
+	<string>Eases at 39°C, restores at 32°C. Turns off danger items</string>
+	<key>highQoS</key>
+	<string>⚠️ Max thread priority</string>
+	<key>highQoS_d</key>
+	<string>Heat, drain, possible stutter</string>
+	<key>hold</key>
+	<string>HOLD 3 SECONDS TO ENABLE
+(swipe down to cancel)</string>
+	<key>hotLock</key>
+	<string>Sleep when hot</string>
+	<key>hotLock_d</key>
+	<string>Stops staying awake</string>
+	<key>key</key>
+	<string>Activation key</string>
+	<key>key_d</key>
+	<string>Only the project owner holds this. Do not share.</string>
+	<key>key_d3</key>
+	<string>Three tiers: a normal key (reminds every 30 min), a Premium key (no reminders, just a small note when you open this page), and an Admin key (completely silent). Only the project owner holds these.</string>
+	<key>killThermal</key>
+	<string>Disable CLTMv2</string>
+	<key>killThermal_d</key>
+	<string>DANGER: may damage battery</string>
+	<key>lowBatt</key>
+	<string>Low battery safety</string>
+	<key>lowBatt40</key>
+	<string>Battery under 40%</string>
+	<key>lowBatt40_d</key>
+	<string>Stops danger items</string>
+	<key>lowBatt_d</key>
+	<string>Below 20% stops danger items</string>
+	<key>lowRes</key>
+	<string>Lower render scale</string>
+	<key>lowRes_d</key>
+	<string>Renders at a slightly lower resolution (85% cap). Noticeably smoother on weaker hardware like the 6s/7, in exchange for softer edges. No warning needed -- it doesn't add heat or risk.</string>
+	<key>lpmSafe</key>
+	<string>Low Power safety</string>
+	<key>lpmSafe_d</key>
+	<string>Low Power Mode stops danger items</string>
+	<key>main</key>
+	<string>General</string>
+	<key>manualResume</key>
+	<string>Stay off until I resume it myself</string>
+	<key>manualResume_d</key>
+	<string>Normally, once Heat guard cools back down it quietly lets danger items resume. Turn this on to make that stick: you must switch the master toggle off and on again before they're usable.</string>
+	<key>maxBright</key>
+	<string>Max brightness</string>
+	<key>maxBright_d</key>
+	<string>Heat and drain</string>
+	<key>maxConcurrency</key>
+	<string>⚠️ Max concurrency</string>
+	<key>maxConcurrency_d</key>
+	<string>Every operation queue is allowed to run 4x the CPU's core count in parallel, instead of whatever the app chose. Heavy CPU load and heat.</string>
+	<key>nativeRender</key>
+	<string>⚠️ Force native render</string>
+	<key>nativeRender_d</key>
+	<string>Heavy GPU, may crash apps</string>
+	<key>nativeScale</key>
+	<string>Native scale</string>
+	<key>nativeScale_d</key>
+	<string>Heavier Metal rendering</string>
+	<key>need_key</key>
+	<string>A correct activation key is required to enable this. Ask taojb if you were given one.</string>
+	<key>nightSafe</key>
+	<string>Night safety</string>
+	<key>nightSafe_d</key>
+	<string>Between midnight and 6am, automatically turns off every danger switch -- in case the phone is charging overnight unattended.</string>
+	<key>noAnim</key>
+	<string>No animations</string>
+	<key>noAnim_d</key>
+	<string>May glitch apps</string>
+	<key>noBlur</key>
+	<string>No blur</string>
+	<key>noBlur_d</key>
+	<string>Less GPU load</string>
+	<key>noBounce</key>
+	<string>No bounce</string>
+	<key>noBounce_d</key>
+	<string>Firm scrolling</string>
+	<key>noHaptic</key>
+	<string>No haptics</string>
+	<key>noHaptic_d</key>
+	<string>No vibration feedback</string>
+	<key>noIndicator</key>
+	<string>Hide scrollbars</string>
+	<key>noIndicator_d</key>
+	<string>Hides indicators</string>
+	<key>noLPM</key>
+	<string>Hide Low Power</string>
+	<key>noLPM_d</key>
+	<string>Apps cannot see it</string>
+	<key>noMotion</key>
+	<string>No parallax</string>
+	<key>noMotion_d</key>
+	<string>No tilt effect</string>
+	<key>noPause</key>
+	<string>⚠️ Never pause frames</string>
+	<key>noPause_d</key>
+	<string>Constant rendering, glitches</string>
+	<key>noShadow</key>
+	<string>No shadows</string>
+	<key>noShadow_d</key>
+	<string>Less drawing</string>
+	<key>noTransition</key>
+	<string>Instant pages</string>
+	<key>noTransition_d</key>
+	<string>No push animation</string>
+	<key>noVsync</key>
+	<string>⚠️ Disable vsync</string>
+	<key>noVsync_d</key>
+	<string>Sends frames straight to the display driver at the Metal layer, skipping vsync. The GPU renders flat out with no pause -- the hottest switch here, and it can tear the image.</string>
+	<key>ok</key>
+	<string>Enable anyway</string>
+	<key>premium_note</key>
+	<string>✓ Premium key — no reminders</string>
+	<key>pulseGuard</key>
+	<string>🛡 Dual safety (required)</string>
+	<key>pulseGuard_confirm</key>
+	<string>Turning this on does two things: (1) while the expert FPS lock is on, the screen dims and brightens gently over a ~4-second cycle, as a reminder it's still active -- NOT a fast flash; (2) it arms SafeNet: if an app crashes while danger switches are on, SmoothX disables exactly the danger switches that were running at that moment and logs it, leaving everything else untouched.
+
+This must be on to use the expert FPS lock.</string>
+	<key>pulseGuard_d</key>
+	<string>Required while the expert FPS lock is on. Turning this off while the lock is active wipes your activation key -- you'll need to type it in again.</string>
+	<key>rate_d</key>
+	<string>⚠️ Requested FPS. Does not change a 60Hz panel; more heat.</string>
+	<key>reportReduceMotion</key>
+	<string>Report reduce motion</string>
+	<key>reportReduceMotion_d</key>
+	<string>Tells apps the system has Reduce Motion on, so apps that respect it skip their own heavy effects.</string>
+	<key>reportReduceTransparency</key>
+	<string>Report reduce transparency</string>
+	<key>reportReduceTransparency_d</key>
+	<string>Same idea, for apps that check whether the system wants less blur/transparency.</string>
+	<key>reset</key>
+	<string>Reset</string>
+	<key>safe</key>
+	<string>🛡 Safety</string>
+	<key>safeRate</key>
+	<string>Drop FPS choice below 50%</string>
+	<key>safeRate_d</key>
+	<string>Back to default</string>
+	<key>safenet_clear</key>
+	<string>Clear</string>
+	<key>safenet_empty</key>
+	<string>Nothing logged yet. This fills in once SafeNet has had to disable a danger switch after a crash, or once an activation key has been wiped because Dual safety was off.</string>
+	<key>safenet_log</key>
+	<string>SafeNet log</string>
+	<key>smooth</key>
+	<string>Smooth</string>
+	<key>storageSafe</key>
+	<string>Storage safety</string>
+	<key>storageSafe_d</key>
+	<string>Under 1GB free, iOS is usually already busy clearing caches -- turns off danger switches so the load doesn't stack.</string>
+	<key>timeLimit</key>
+	<string>30 minute limit</string>
+	<key>timeLimit_d</key>
+	<string>Turns danger items off</string>
+	<key>triple</key>
+	<string>Triple buffer</string>
+	<key>triple_d</key>
+	<string>Steadier, more lag</string>
+	<key>w1</key>
+	<string>The FPS lock forces the screen to render at exactly one chosen rate, overriding every automatic adjustment iOS normally makes. Expect noticeably more heat and faster battery drain, especially in heavy games or long sessions.</string>
+	<key>w2</key>
+	<string>Because it's forced, apps can stutter, freeze for a few seconds, or make SpringBoard crash and restart (respring) if they can't keep up. Anything you were typing elsewhere can be lost when that happens.</string>
+	<key>w3</key>
+	<string>This sits outside anything Theos or Apple officially supports -- nobody can guarantee long-term battery or hardware safety. Turning it on is your call, and so is everything that follows from it. Are you sure you want to continue?</string>
+	<key>w4</key>
+	<string>Type the phrase below exactly, as a final confirmation that you've read and understood the risk. Getting it wrong or leaving it blank sends you back to the first warning.
+
+%@</string>
+	<key>warn</key>
+	<string>Warning</string>
+</dict>
+</plist>

@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>aniso</key>
+	<string>⚠️ Anisotropía 16x</string>
+	<key>aniso_d</key>
+	<string>Más GPU y calor</string>
+	<key>appleThermal</key>
+	<string>Seguir estado térmico</string>
+	<key>appleThermal_d</key>
+	<string>Grave corta lo peligroso</string>
+	<key>autoLock</key>
+	<string>Permitir bloqueo</string>
+	<key>autoLock_d</key>
+	<string>Anula pantalla activa</string>
+	<key>awake</key>
+	<string>Pantalla activa</string>
+	<key>awake_d</key>
+	<string>Sin bloqueo</string>
+	<key>boostGCD</key>
+	<string>⚠️ Impulsar GCD</string>
+	<key>boostGCD_d</key>
+	<string>Ignora prioridades</string>
+	<key>boostQueues</key>
+	<string>⚠️ Impulsar tareas</string>
+	<key>boostQueues_d</key>
+	<string>Más CPU y calor</string>
+	<key>callSafe</key>
+	<string>Seguridad en llamadas</string>
+	<key>callSafe_d</key>
+	<string>Durante una llamada, apaga los interruptores peligrosos -- no hace falta forzar gráficos si no estás jugando.</string>
+	<key>cancel</key>
+	<string>Cancelar</string>
+	<key>cap30</key>
+	<string>Límite 30 FPS</string>
+	<key>cap30_d</key>
+	<string>Menos calor</string>
+	<key>chargeSafe</key>
+	<string>Seguridad carga</string>
+	<key>chargeSafe_d</key>
+	<string>Al cargar corta lo peligroso</string>
+	<key>confirm_phrase</key>
+	<string>ENTIENDO EL RIESGO</string>
+	<key>continuous</key>
+	<string>⚠️ Metal continuo</string>
+	<key>continuous_d</key>
+	<string>Calor y gasto</string>
+	<key>coolState</key>
+	<string>Informar frío</string>
+	<key>coolState_d</key>
+	<string>Gráficos completos</string>
+	<key>customHz</key>
+	<string>Hz personalizado</string>
+	<key>customHz_d</key>
+	<string>Sustituye la opción de arriba, 30-120. No cambia un panel de 60Hz.</string>
+	<key>danger</key>
+	<string>⚠️ Peligro</string>
+	<key>dimHot</key>
+	<string>Atenuar con calor</string>
+	<key>dimHot_d</key>
+	<string>Baja al 40%</string>
+	<key>enabled</key>
+	<string>Activar</string>
+	<key>enabled_d</key>
+	<string>Interruptor general</string>
+	<key>expert</key>
+	<string>⛔ Bloqueo FPS experto</string>
+	<key>expert_d</key>
+	<string>NO tocar si no eres experto. Toca otra vez para apagar.</string>
+	<key>expert_off</key>
+	<string>Modo experto apagado.</string>
+	<key>faceDownSafe</key>
+	<string>Seguridad boca abajo</string>
+	<key>faceDownSafe_d</key>
+	<string>Cuando el teléfono está boca abajo sobre una superficie (peor disipación), apaga los interruptores peligrosos.</string>
+	<key>fastAnim</key>
+	<string>Animación rápida</string>
+	<key>fastAnim_d</key>
+	<string>1,6 veces</string>
+	<key>fastScroll</key>
+	<string>Frenar scroll</string>
+	<key>fastScroll_d</key>
+	<string>Para antes</string>
+	<key>fastWindow</key>
+	<string>⚠️ Ventana 2x</string>
+	<key>fastWindow_d</key>
+	<string>Puede fallar vídeo</string>
+	<key>force60</key>
+	<string>Forzar 60 FPS</string>
+	<key>force60_d</key>
+	<string>Calor y gasto</string>
+	<key>forceHDR</key>
+	<string>⚠️ Forzar HDR/gama amplia</string>
+	<key>forceHDR_d</key>
+	<string>Fuerza la capa Metal a renderizar en HDR/gama amplia aunque la app no lo pidiera. Carga notablemente más la GPU y el controlador de pantalla.</string>
+	<key>guard</key>
+	<string>Protector térmico</string>
+	<key>guard_d</key>
+	<string>Baja a 39°C, vuelve a 32°C</string>
+	<key>highQoS</key>
+	<string>⚠️ Prioridad máxima</string>
+	<key>highQoS_d</key>
+	<string>Calor, gasto, posibles tirones</string>
+	<key>hold</key>
+	<string>MANTÉN 3 SEGUNDOS
+(desliza para cancelar)</string>
+	<key>hotLock</key>
+	<string>Reposo si calienta</string>
+	<key>hotLock_d</key>
+	<string>Permite bloquear</string>
+	<key>key</key>
+	<string>Clave de activación</string>
+	<key>key_d</key>
+	<string>Solo el dueño del proyecto la tiene. No la compartas.</string>
+	<key>key_d3</key>
+	<string>Tres niveles: clave normal (avisa cada 30 min), clave Premium (sin avisos, solo una nota pequeña al abrir esta página) y clave Admin (totalmente silenciosa). Solo el dueño del proyecto las tiene.</string>
+	<key>killThermal</key>
+	<string>Desactivar CLTMv2</string>
+	<key>killThermal_d</key>
+	<string>PELIGRO: daña la batería</string>
+	<key>lowBatt</key>
+	<string>Seguridad batería</string>
+	<key>lowBatt40</key>
+	<string>Batería bajo 40%</string>
+	<key>lowBatt40_d</key>
+	<string>Corta lo peligroso</string>
+	<key>lowBatt_d</key>
+	<string>Bajo 20% corta lo peligroso</string>
+	<key>lowRes</key>
+	<string>Bajar resolución de render</string>
+	<key>lowRes_d</key>
+	<string>Renderiza a una resolución algo menor (tope 85%). Notablemente más fluido en hardware más débil como el 6s/7, a cambio de bordes algo más suaves. No necesita aviso -- no añade calor ni riesgo.</string>
+	<key>lpmSafe</key>
+	<string>Seguridad ahorro</string>
+	<key>lpmSafe_d</key>
+	<string>El ahorro corta lo peligroso</string>
+	<key>main</key>
+	<string>General</string>
+	<key>manualResume</key>
+	<string>Seguir apagado hasta que yo reactive</string>
+	<key>manualResume_d</key>
+	<string>Normalmente, cuando el protector térmico se enfría, deja que lo peligroso se reanude en silencio. Activa esto para que se quede apagado: debes apagar y encender el interruptor maestro para volver a usarlo.</string>
+	<key>maxBright</key>
+	<string>Brillo máximo</string>
+	<key>maxBright_d</key>
+	<string>Calor y gasto</string>
+	<key>maxConcurrency</key>
+	<string>⚠️ Concurrencia máxima</string>
+	<key>maxConcurrency_d</key>
+	<string>Cada cola de operaciones puede correr 4 veces el número de núcleos de la CPU en paralelo, en vez de lo que la app eligiera. Mucha carga y calor en la CPU.</string>
+	<key>nativeRender</key>
+	<string>⚠️ Forzar render nativo</string>
+	<key>nativeRender_d</key>
+	<string>Mucha GPU, puede cerrar apps</string>
+	<key>nativeScale</key>
+	<string>Escala nativa</string>
+	<key>nativeScale_d</key>
+	<string>Render más pesado</string>
+	<key>need_key</key>
+	<string>Se necesita una clave correcta para activar esto. Pregunta a taojb.</string>
+	<key>nightSafe</key>
+	<string>Seguridad nocturna</string>
+	<key>nightSafe_d</key>
+	<string>Entre medianoche y las 6am, apaga automáticamente todos los interruptores peligrosos -- por si el teléfono carga toda la noche sin supervisión.</string>
+	<key>noAnim</key>
+	<string>Sin animación</string>
+	<key>noAnim_d</key>
+	<string>Puede fallar apps</string>
+	<key>noBlur</key>
+	<string>Sin desenfoque</string>
+	<key>noBlur_d</key>
+	<string>Menos GPU</string>
+	<key>noBounce</key>
+	<string>Sin rebote</string>
+	<key>noBounce_d</key>
+	<string>Scroll firme</string>
+	<key>noHaptic</key>
+	<string>Sin vibración</string>
+	<key>noHaptic_d</key>
+	<string>Sin respuesta háptica</string>
+	<key>noIndicator</key>
+	<string>Ocultar barras</string>
+	<key>noIndicator_d</key>
+	<string>Sin indicadores</string>
+	<key>noLPM</key>
+	<string>Ocultar ahorro</string>
+	<key>noLPM_d</key>
+	<string>Apps no lo ven</string>
+	<key>noMotion</key>
+	<string>Sin paralaje</string>
+	<key>noMotion_d</key>
+	<string>Sin inclinación</string>
+	<key>noPause</key>
+	<string>⚠️ No pausar cuadros</string>
+	<key>noPause_d</key>
+	<string>Render constante</string>
+	<key>noShadow</key>
+	<string>Sin sombras</string>
+	<key>noShadow_d</key>
+	<string>Menos dibujo</string>
+	<key>noTransition</key>
+	<string>Páginas al instante</string>
+	<key>noTransition_d</key>
+	<string>Sin transición</string>
+	<key>noVsync</key>
+	<string>⚠️ Desactivar vsync</string>
+	<key>noVsync_d</key>
+	<string>Envía los cuadros directo al driver de pantalla en la capa Metal, sin esperar vsync. La GPU renderiza sin pausa -- el interruptor más caliente aquí, y puede rasgar la imagen.</string>
+	<key>ok</key>
+	<string>Activar</string>
+	<key>premium_note</key>
+	<string>✓ Clave Premium — sin avisos</string>
+	<key>pulseGuard</key>
+	<string>🛡 Seguridad doble (obligatoria)</string>
+	<key>pulseGuard_confirm</key>
+	<string>Activar esto hace dos cosas: (1) mientras el bloqueo FPS experto esté activo, la pantalla se atenúa y aclara suavemente en un ciclo de ~4 segundos, como recordatorio de que sigue activo -- NO es un parpadeo rápido; (2) activa SafeNet: si una app se cierra de golpe con interruptores peligrosos encendidos, SmoothX apaga justo los que estaban activos en ese momento y lo registra, sin tocar el resto.
+
+Esto debe estar activo para usar el bloqueo FPS experto.</string>
+	<key>pulseGuard_d</key>
+	<string>Obligatorio mientras el bloqueo FPS experto esté activo. Apagarlo con el bloqueo activo borra tu clave de activación -- tendrás que escribirla de nuevo.</string>
+	<key>rate_d</key>
+	<string>⚠️ FPS pedidos. No cambia una pantalla de 60Hz.</string>
+	<key>reportReduceMotion</key>
+	<string>Reportar menos movimiento</string>
+	<key>reportReduceMotion_d</key>
+	<string>Indica a las apps que el sistema tiene activado Reducir movimiento, para que omitan sus propios efectos pesados.</string>
+	<key>reportReduceTransparency</key>
+	<string>Reportar menos transparencia</string>
+	<key>reportReduceTransparency_d</key>
+	<string>Lo mismo, para apps que comprueban si el sistema quiere menos desenfoque/transparencia.</string>
+	<key>reset</key>
+	<string>Restablecer</string>
+	<key>safe</key>
+	<string>🛡 Seguridad</string>
+	<key>safeRate</key>
+	<string>Sin FPS extra bajo 50%</string>
+	<key>safeRate_d</key>
+	<string>Vuelve al valor normal</string>
+	<key>safenet_clear</key>
+	<string>Borrar</string>
+	<key>safenet_empty</key>
+	<string>Nada registrado aún. Esto se llena cuando SafeNet ha tenido que apagar un interruptor peligroso tras un cierre inesperado, o cuando se borró una clave por tener la seguridad doble apagada.</string>
+	<key>safenet_log</key>
+	<string>Registro de SafeNet</string>
+	<key>smooth</key>
+	<string>Fluidez</string>
+	<key>storageSafe</key>
+	<string>Seguridad de almacenamiento</string>
+	<key>storageSafe_d</key>
+	<string>Con menos de 1GB libre, iOS suele estar ya ocupado limpiando cachés -- apaga los interruptores peligrosos para no sumar carga.</string>
+	<key>timeLimit</key>
+	<string>Límite 30 min</string>
+	<key>timeLimit_d</key>
+	<string>Apaga lo peligroso</string>
+	<key>triple</key>
+	<string>Triple búfer</string>
+	<key>triple_d</key>
+	<string>Estable, más retardo</string>
+	<key>w1</key>
+	<string>El bloqueo de FPS fuerza la pantalla a una sola tasa fija, anulando todo ajuste automático de iOS. Esperarás más calor y batería más rápido, sobre todo en juegos pesados o sesiones largas.</string>
+	<key>w2</key>
+	<string>Al ser forzado, las apps pueden trabarse, congelarse unos segundos, o hacer que SpringBoard se reinicie (respring). Lo que estuvieras escribiendo en otra app puede perderse si eso pasa.</string>
+	<key>w3</key>
+	<string>Esto queda fuera de lo que Theos o Apple respaldan oficialmente; nadie garantiza la seguridad de la batería o el hardware a largo plazo. Activarlo es tu decisión, y también lo que venga después. ¿Seguro que quieres continuar?</string>
+	<key>w4</key>
+	<string>Escribe exactamente la frase de abajo como confirmación final de que leíste y entendiste el riesgo. Si te equivocas o la dejas vacía, vuelves a la primera advertencia.
+
+%@</string>
+	<key>warn</key>
+	<string>Aviso</string>
+</dict>
+</plist>

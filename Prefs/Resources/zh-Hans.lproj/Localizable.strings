@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>aniso</key>
+	<string>⚠️ 16倍各向异性过滤</string>
+	<key>aniso_d</key>
+	<string>GPU负载更高，更热</string>
+	<key>appleThermal</key>
+	<string>遵循苹果温度状态</string>
+	<key>appleThermal_d</key>
+	<string>严重时停用危险项</string>
+	<key>autoLock</key>
+	<string>始终允许锁屏</string>
+	<key>autoLock_d</key>
+	<string>覆盖常亮</string>
+	<key>awake</key>
+	<string>常亮</string>
+	<key>awake_d</key>
+	<string>不自动锁屏</string>
+	<key>boostGCD</key>
+	<string>⚠️ 提升GCD队列</string>
+	<key>boostGCD_d</key>
+	<string>无视应用优先级</string>
+	<key>boostQueues</key>
+	<string>⚠️ 提升任务优先级</string>
+	<key>boostQueues_d</key>
+	<string>耗CPU发热</string>
+	<key>callSafe</key>
+	<string>通话安全</string>
+	<key>callSafe_d</key>
+	<string>通话期间自动关闭危险开关——非游戏场景无需强行提升图形负载。</string>
+	<key>cancel</key>
+	<string>取消</string>
+	<key>cap30</key>
+	<string>限制30帧</string>
+	<key>cap30_d</key>
+	<string>降温省电</string>
+	<key>chargeSafe</key>
+	<string>充电保护</string>
+	<key>chargeSafe_d</key>
+	<string>充电时停用危险项</string>
+	<key>confirm_phrase</key>
+	<string>我已知晓风险</string>
+	<key>continuous</key>
+	<string>⚠️ Metal持续渲染</string>
+	<key>continuous_d</key>
+	<string>发热耗电</string>
+	<key>coolState</key>
+	<string>报告低温</string>
+	<key>coolState_d</key>
+	<string>应用不降画质</string>
+	<key>customHz</key>
+	<string>自定义帧率</string>
+	<key>customHz_d</key>
+	<string>覆盖上方选择，30-120。不会改变60Hz屏幕。</string>
+	<key>danger</key>
+	<string>⚠️ 危险</string>
+	<key>dimHot</key>
+	<string>过热调暗</string>
+	<key>dimHot_d</key>
+	<string>降至40%</string>
+	<key>enabled</key>
+	<string>启用</string>
+	<key>enabled_d</key>
+	<string>总开关</string>
+	<key>expert</key>
+	<string>⛔ 专家帧率锁定</string>
+	<key>expert_d</key>
+	<string>非专家请勿使用。再次点击关闭。</string>
+	<key>expert_off</key>
+	<string>专家模式已关闭。</string>
+	<key>faceDownSafe</key>
+	<string>屏幕朝下安全</string>
+	<key>faceDownSafe_d</key>
+	<string>手机屏幕朝下放置时（散热较差）自动关闭危险开关。</string>
+	<key>fastAnim</key>
+	<string>快速动画</string>
+	<key>fastAnim_d</key>
+	<string>快1.6倍</string>
+	<key>fastScroll</key>
+	<string>快速停止滚动</string>
+	<key>fastScroll_d</key>
+	<string>更快停下</string>
+	<key>fastWindow</key>
+	<string>⚠️ 窗口2倍速</string>
+	<key>fastWindow_d</key>
+	<string>可能影响视频游戏</string>
+	<key>force60</key>
+	<string>强制60帧</string>
+	<key>force60_d</key>
+	<string>发热耗电</string>
+	<key>forceHDR</key>
+	<string>⚠️ 强制HDR/广色域</string>
+	<key>forceHDR_d</key>
+	<string>即使应用未请求，也强制Metal层以HDR/广色域方式渲染。对GPU和显示控制器的负担明显更重。</string>
+	<key>guard</key>
+	<string>温度保护</string>
+	<key>guard_d</key>
+	<string>39°C降频，32°C恢复，关闭危险项</string>
+	<key>highQoS</key>
+	<string>⚠️ 最高线程优先级</string>
+	<key>highQoS_d</key>
+	<string>发热耗电，可能卡顿</string>
+	<key>hold</key>
+	<string>长按3秒开启
+（下滑取消）</string>
+	<key>hotLock</key>
+	<string>过热可锁屏</string>
+	<key>hotLock_d</key>
+	<string>停止常亮</string>
+	<key>key</key>
+	<string>激活码</string>
+	<key>key_d</key>
+	<string>仅项目所有者持有。请勿分享。</string>
+	<key>key_d3</key>
+	<string>共三档：普通密钥（每30分钟提醒）、Premium密钥（不提醒，仅在打开此页时显示小字提示）、Admin密钥（完全静默）。仅项目所有者持有这些密钥。</string>
+	<key>killThermal</key>
+	<string>关闭CLTMv2</string>
+	<key>killThermal_d</key>
+	<string>危险：可能损坏电池</string>
+	<key>lowBatt</key>
+	<string>低电量保护</string>
+	<key>lowBatt40</key>
+	<string>电量低于40%</string>
+	<key>lowBatt40_d</key>
+	<string>停用危险项</string>
+	<key>lowBatt_d</key>
+	<string>低于20%停用危险项</string>
+	<key>lowRes</key>
+	<string>降低渲染分辨率</string>
+	<key>lowRes_d</key>
+	<string>以略低的分辨率渲染（上限85%）。在6s/7等较弱机型上明显更流畅，代价是边缘略显柔和。无需警告，不会增加发热或风险。</string>
+	<key>lpmSafe</key>
+	<string>省电模式保护</string>
+	<key>lpmSafe_d</key>
+	<string>停用危险项</string>
+	<key>main</key>
+	<string>通用</string>
+	<key>manualResume</key>
+	<string>保持关闭直到我手动恢复</string>
+	<key>manualResume_d</key>
+	<string>通常温度保护降温后会悄悄恢复危险项。开启此项后将保持关闭：必须手动关闭再打开总开关才能再次使用。</string>
+	<key>maxBright</key>
+	<string>最大亮度</string>
+	<key>maxBright_d</key>
+	<string>发热耗电</string>
+	<key>maxConcurrency</key>
+	<string>⚠️ 最大并发</string>
+	<key>maxConcurrency_d</key>
+	<string>每个任务队列都被允许以CPU核心数的4倍并发运行，而非应用自行设定的数值。CPU负载和发热显著增加。</string>
+	<key>nativeRender</key>
+	<string>⚠️ 强制原生渲染</string>
+	<key>nativeRender_d</key>
+	<string>GPU负载高，可能闪退</string>
+	<key>nativeScale</key>
+	<string>原生分辨率</string>
+	<key>nativeScale_d</key>
+	<string>渲染负担更重</string>
+	<key>need_key</key>
+	<string>需要正确的激活码才能开启此项。如获授权请询问 taojb。</string>
+	<key>nightSafe</key>
+	<string>夜间安全</string>
+	<key>nightSafe_d</key>
+	<string>凌晨0点到6点自动关闭所有危险开关——以防手机整夜无人看管地充电。</string>
+	<key>noAnim</key>
+	<string>关闭动画</string>
+	<key>noAnim_d</key>
+	<string>可能显示异常</string>
+	<key>noBlur</key>
+	<string>关闭模糊</string>
+	<key>noBlur_d</key>
+	<string>降低GPU负载</string>
+	<key>noBounce</key>
+	<string>关闭回弹</string>
+	<key>noBounce_d</key>
+	<string>滚动更稳</string>
+	<key>noHaptic</key>
+	<string>关闭触感</string>
+	<key>noHaptic_d</key>
+	<string>无震动反馈</string>
+	<key>noIndicator</key>
+	<string>隐藏滚动条</string>
+	<key>noIndicator_d</key>
+	<string>隐藏指示条</string>
+	<key>noLPM</key>
+	<string>隐藏低电量模式</string>
+	<key>noLPM_d</key>
+	<string>应用无法检测</string>
+	<key>noMotion</key>
+	<string>关闭视差</string>
+	<key>noMotion_d</key>
+	<string>无倾斜效果</string>
+	<key>noPause</key>
+	<string>⚠️ 禁止暂停帧</string>
+	<key>noPause_d</key>
+	<string>持续渲染易出错</string>
+	<key>noShadow</key>
+	<string>关闭阴影</string>
+	<key>noShadow_d</key>
+	<string>减少绘制</string>
+	<key>noTransition</key>
+	<string>即时切页</string>
+	<key>noTransition_d</key>
+	<string>无切换动画</string>
+	<key>noVsync</key>
+	<string>⚠️ 关闭垂直同步</string>
+	<key>noVsync_d</key>
+	<string>在Metal层直接将帧发送给显示驱动，跳过垂直同步等待。GPU持续全力渲染，是所有开关中发热最严重的，可能导致画面撕裂。</string>
+	<key>ok</key>
+	<string>仍然开启</string>
+	<key>premium_note</key>
+	<string>✓ Premium密钥 — 不再提醒</string>
+	<key>pulseGuard</key>
+	<string>🛡 双重保护（必须开启）</string>
+	<key>pulseGuard_confirm</key>
+	<string>开启此项会做两件事：(1) 专家帧率锁定开启期间，屏幕会以约4秒周期轻柔地明暗变化，提醒你它仍在运行——不是快速闪烁；(2) 启用SafeNet：若某应用在危险开关开启时崩溃，SmoothX会自动关闭当时正在运行的危险开关并记录日志，其余功能不受影响。
+
+要使用专家帧率锁定，必须开启此项。</string>
+	<key>pulseGuard_d</key>
+	<string>使用专家帧率锁定时必须开启。在锁定开启期间关闭此项会清除激活码，需要重新输入才能继续使用。</string>
+	<key>rate_d</key>
+	<string>⚠️ 请求帧率。不会改变60Hz屏幕；更热。</string>
+	<key>reportReduceMotion</key>
+	<string>报告减少动态效果</string>
+	<key>reportReduceMotion_d</key>
+	<string>告知应用系统已开启减少动态效果，让遵循该设置的应用自行跳过较重的效果。</string>
+	<key>reportReduceTransparency</key>
+	<string>报告减少透明度</string>
+	<key>reportReduceTransparency_d</key>
+	<string>同理，告知应用系统正在减少透明/模糊效果。</string>
+	<key>reset</key>
+	<string>恢复默认</string>
+	<key>safe</key>
+	<string>🛡 安全</string>
+	<key>safeRate</key>
+	<string>电量低于50%取消帧率</string>
+	<key>safeRate_d</key>
+	<string>恢复默认</string>
+	<key>safenet_clear</key>
+	<string>清除</string>
+	<key>safenet_empty</key>
+	<string>暂无记录。只有在SafeNet因崩溃而关闭某个危险开关，或因双重保护关闭而清除激活码时，这里才会出现内容。</string>
+	<key>safenet_log</key>
+	<string>SafeNet日志</string>
+	<key>smooth</key>
+	<string>流畅</string>
+	<key>storageSafe</key>
+	<string>存储空间安全</string>
+	<key>storageSafe_d</key>
+	<string>可用空间低于1GB时，iOS通常已在忙于清理缓存——关闭危险开关以避免负载叠加。</string>
+	<key>timeLimit</key>
+	<string>30分钟限制</string>
+	<key>timeLimit_d</key>
+	<string>自动关闭危险项</string>
+	<key>triple</key>
+	<string>三重缓冲</string>
+	<key>triple_d</key>
+	<string>更稳但延迟高</string>
+	<key>w1</key>
+	<string>帧率锁定会强制屏幕以你选择的单一帧率渲染，覆盖iOS的所有自动调节。机身会明显更热，电量消耗更快，尤其在重度游戏或长时间使用时。</string>
+	<key>w2</key>
+	<string>由于是强制锁定，应用可能卡顿、冻结数秒，或导致SpringBoard崩溃重启（respring）。届时你在其他应用中未保存的输入内容可能丢失。</string>
+	<key>w3</key>
+	<string>此功能不在Theos或苹果官方支持范围内，没有人能保证长期的电池或硬件安全。是否开启由你自行决定，由此产生的一切后果也由你承担。确定要继续吗？</string>
+	<key>w4</key>
+	<string>请准确输入下方短语，作为你已阅读并理解风险的最终确认。输错或留空将返回第一条警告重新开始。
+
+%@</string>
+	<key>warn</key>
+	<string>警告</string>
+</dict>
+</plist>

@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>aniso</key>
+	<string>⚠️ Lọc ảnh 16x</string>
+	<key>aniso_d</key>
+	<string>GPU nặng hơn, nóng hơn</string>
+	<key>appleThermal</key>
+	<string>Theo cảnh báo nhiệt Apple</string>
+	<key>appleThermal_d</key>
+	<string>Mức serious thì ngắt nguy hiểm</string>
+	<key>autoLock</key>
+	<string>Luôn cho tự khoá</string>
+	<key>autoLock_d</key>
+	<string>Bỏ ép sáng màn</string>
+	<key>awake</key>
+	<string>Giữ màn sáng</string>
+	<key>awake_d</key>
+	<string>Không tự khoá</string>
+	<key>boostGCD</key>
+	<string>⚠️ Ép hàng đợi GCD</string>
+	<key>boostGCD_d</key>
+	<string>Vượt phân bổ CPU của Apple</string>
+	<key>boostQueues</key>
+	<string>⚠️ Ép ưu tiên tác vụ</string>
+	<key>boostQueues_d</key>
+	<string>Tốn CPU, nóng</string>
+	<key>callSafe</key>
+	<string>An toàn khi gọi điện</string>
+	<key>callSafe_d</key>
+	<string>Trong lúc đang gọi điện, tự tắt mục nguy hiểm — không cần ép đồ hoạ khi không chơi game.</string>
+	<key>cancel</key>
+	<string>Huỷ</string>
+	<key>cap30</key>
+	<string>Giới hạn 30 FPS</string>
+	<key>cap30_d</key>
+	<string>Mát máy, tiết kiệm pin</string>
+	<key>chargeSafe</key>
+	<string>An toàn khi sạc</string>
+	<key>chargeSafe_d</key>
+	<string>Đang sạc ngắt mục nguy hiểm</string>
+	<key>confirm_phrase</key>
+	<string>TÔI HIỂU RỦI RO</string>
+	<key>continuous</key>
+	<string>⚠️ Vẽ Metal liên tục</string>
+	<key>continuous_d</key>
+	<string>Nóng, tốn pin</string>
+	<key>coolState</key>
+	<string>Báo máy mát</string>
+	<key>coolState_d</key>
+	<string>App không tự giảm đồ hoạ</string>
+	<key>customHz</key>
+	<string>Hz tuỳ chỉnh</string>
+	<key>customHz_d</key>
+	<string>Ghi đè mức chọn ở trên, 30-120. Không đổi tần số thật của màn 60Hz.</string>
+	<key>danger</key>
+	<string>⚠️ Nguy hiểm</string>
+	<key>dimHot</key>
+	<string>Giảm sáng khi nóng</string>
+	<key>dimHot_d</key>
+	<string>Hạ còn 40%</string>
+	<key>enabled</key>
+	<string>Bật SmoothX</string>
+	<key>enabled_d</key>
+	<string>Công tắc tổng</string>
+	<key>expert</key>
+	<string>⛔ Khoá FPS chuyên gia</string>
+	<key>expert_d</key>
+	<string>CẤM ĐỤNG nếu không phải chuyên gia. Nhấn lần nữa để tắt.</string>
+	<key>expert_off</key>
+	<string>Đã tắt chế độ chuyên gia.</string>
+	<key>faceDownSafe</key>
+	<string>An toàn khi úp mặt</string>
+	<key>faceDownSafe_d</key>
+	<string>Khi máy úp màn hình xuống bàn (toả nhiệt kém hơn), tự tắt mục nguy hiểm.</string>
+	<key>fastAnim</key>
+	<string>Animation nhanh</string>
+	<key>fastAnim_d</key>
+	<string>Nhanh hơn 1,6 lần</string>
+	<key>fastScroll</key>
+	<string>Cuộn gọn</string>
+	<key>fastScroll_d</key>
+	<string>Dừng cuộn nhanh</string>
+	<key>fastWindow</key>
+	<string>⚠️ Cửa sổ tốc độ 2x</string>
+	<key>fastWindow_d</key>
+	<string>Có thể lỗi video, game</string>
+	<key>force60</key>
+	<string>Ép 60 FPS</string>
+	<key>force60_d</key>
+	<string>Nóng, tốn pin</string>
+	<key>forceHDR</key>
+	<string>⚠️ Ép HDR/dải màu rộng</string>
+	<key>forceHDR_d</key>
+	<string>Ép lớp Metal dựng hình ở chế độ HDR/dải màu rộng dù app không yêu cầu. Nặng hơn hẳn cho GPU và bộ điều khiển màn hình.</string>
+	<key>guard</key>
+	<string>Bảo vệ nhiệt</string>
+	<key>guard_d</key>
+	<string>39°C giảm nhẹ xung, 32°C khôi phục. Tắt mục nguy hiểm</string>
+	<key>highQoS</key>
+	<string>⚠️ Ưu tiên luồng tối đa</string>
+	<key>highQoS_d</key>
+	<string>Tốn pin, nóng, có thể giật</string>
+	<key>hold</key>
+	<string>GIỮ 3 GIÂY ĐỂ BẬT
+(vuốt xuống để huỷ)</string>
+	<key>hotLock</key>
+	<string>Khoá màn khi nóng</string>
+	<key>hotLock_d</key>
+	<string>Ngừng giữ sáng</string>
+	<key>key</key>
+	<string>Mã kích hoạt</string>
+	<key>key_d</key>
+	<string>Chỉ chủ dự án mới có mã này. Không chia sẻ.</string>
+	<key>key_d3</key>
+	<string>Có 3 cấp: khoá thường (nhắc mỗi 30 phút), khoá Premium (không nhắc, chỉ có dòng chữ nhỏ khi mở trang này), khoá Admin (im lặng hoàn toàn). Chỉ chủ dự án mới có các mã này.</string>
+	<key>killThermal</key>
+	<string>Tắt CLTMv2</string>
+	<key>killThermal_d</key>
+	<string>NGUY HIỂM: có thể hại pin</string>
+	<key>lowBatt</key>
+	<string>An toàn pin yếu</string>
+	<key>lowBatt40</key>
+	<string>Pin dưới 40%</string>
+	<key>lowBatt40_d</key>
+	<string>Ngắt mục nguy hiểm</string>
+	<key>lowBatt_d</key>
+	<string>Dưới 20% ngắt mục nguy hiểm</string>
+	<key>lowRes</key>
+	<string>Giảm độ phân giải vẽ</string>
+	<key>lowRes_d</key>
+	<string>Vẽ ở độ phân giải thấp hơn một chút (tối đa 85%). Giúp máy yếu như 6s/7 mượt hơn rõ rệt, đổi lại hình hơi mềm cạnh. Không cần cảnh báo vì không gây nóng hay hại máy.</string>
+	<key>lpmSafe</key>
+	<string>Pin yếu thì dừng</string>
+	<key>lpmSafe_d</key>
+	<string>Bật tiết kiệm pin sẽ ngắt mục nguy hiểm</string>
+	<key>main</key>
+	<string>Chung</string>
+	<key>manualResume</key>
+	<string>Giữ tắt đến khi tôi tự bật lại</string>
+	<key>manualResume_d</key>
+	<string>Khi Bảo vệ nhiệt từng phải tắt mục nguy hiểm vì nóng, mặc định nó tự bật lại khi máy nguội. Bật mục này để nó GIỮ TẮT, bạn phải tự tắt rồi bật lại công tắc tổng mới dùng tiếp được.</string>
+	<key>maxBright</key>
+	<string>Sáng tối đa</string>
+	<key>maxBright_d</key>
+	<string>Nóng, tốn pin</string>
+	<key>maxConcurrency</key>
+	<string>⚠️ Ép song song tối đa</string>
+	<key>maxConcurrency_d</key>
+	<string>Mọi hàng đợi tác vụ được phép chạy song song gấp 4 lần số nhân CPU, thay vì mức app tự chọn. CPU tải nặng và nóng hơn hẳn.</string>
+	<key>nativeRender</key>
+	<string>⚠️ Ép render độ nét gốc</string>
+	<key>nativeRender_d</key>
+	<string>Nặng GPU, có thể văng app</string>
+	<key>nativeScale</key>
+	<string>Độ nét gốc</string>
+	<key>nativeScale_d</key>
+	<string>Game Metal render nặng hơn</string>
+	<key>need_key</key>
+	<string>Cần mã kích hoạt đúng mới bật được mục này. Hỏi taojb nếu bạn được cấp mã.</string>
+	<key>nightSafe</key>
+	<string>An toàn ban đêm</string>
+	<key>nightSafe_d</key>
+	<string>Từ 0h đến 6h sáng, tự tắt mọi mục nguy hiểm — phòng khi máy sạc qua đêm không ai trông.</string>
+	<key>noAnim</key>
+	<string>Tắt animation</string>
+	<key>noAnim_d</key>
+	<string>Có thể làm app hiển thị lạ</string>
+	<key>noBlur</key>
+	<string>Tắt làm mờ</string>
+	<key>noBlur_d</key>
+	<string>Giảm tải GPU</string>
+	<key>noBounce</key>
+	<string>Tắt nảy cuộn</string>
+	<key>noBounce_d</key>
+	<string>Cuộn chắc tay</string>
+	<key>noHaptic</key>
+	<string>Tắt rung</string>
+	<key>noHaptic_d</key>
+	<string>Bỏ rung phản hồi</string>
+	<key>noIndicator</key>
+	<string>Ẩn thanh cuộn</string>
+	<key>noIndicator_d</key>
+	<string>Ẩn thanh cuộn</string>
+	<key>noLPM</key>
+	<string>Ẩn pin yếu</string>
+	<key>noLPM_d</key>
+	<string>App không biết chế độ pin yếu</string>
+	<key>noMotion</key>
+	<string>Tắt parallax</string>
+	<key>noMotion_d</key>
+	<string>Bỏ hiệu ứng nghiêng</string>
+	<key>noPause</key>
+	<string>⚠️ Chặn tạm dừng khung hình</string>
+	<key>noPause_d</key>
+	<string>Render liên tục, dễ lỗi</string>
+	<key>noShadow</key>
+	<string>Tắt đổ bóng</string>
+	<key>noShadow_d</key>
+	<string>Giảm tải vẽ</string>
+	<key>noTransition</key>
+	<string>Chuyển trang tức thì</string>
+	<key>noTransition_d</key>
+	<string>Bỏ hiệu ứng chuyển</string>
+	<key>noVsync</key>
+	<string>⚠️ Tắt đồng bộ khung hình</string>
+	<key>noVsync_d</key>
+	<string>Lớp Metal gửi thẳng khung hình xuống driver màn, bỏ qua chờ đồng bộ. GPU vẽ liên tục không nghỉ, nóng nhất trong tất cả các mục, có thể gây xé hình.</string>
+	<key>ok</key>
+	<string>Vẫn bật</string>
+	<key>premium_note</key>
+	<string>✓ Khoá Premium — không nhắc lại</string>
+	<key>pulseGuard</key>
+	<string>🛡 An toàn kép (bắt buộc)</string>
+	<key>pulseGuard_confirm</key>
+	<string>Bật mục này sẽ làm hai việc: (1) màn hình sẽ sáng mờ dần nhẹ nhàng theo chu kỳ ~4 giây khi Khoá FPS đang bật, để nhắc bạn nó vẫn đang chạy — KHÔNG nhấp nháy nhanh; (2) bật lưới SafeNet: nếu một app bị crash trong khi có mục nguy hiểm đang bật, SmoothX tự tắt đúng những mục nguy hiểm đang chạy lúc đó và ghi vào nhật ký, các mục khác không bị ảnh hưởng.
+
+Bắt buộc phải bật mục này nếu muốn dùng Khoá FPS chuyên gia.</string>
+	<key>pulseGuard_d</key>
+	<string>Bắt buộc bật khi dùng Khoá FPS chuyên gia. Tắt mục này trong khi khoá FPS đang bật sẽ tự xoá mã kích hoạt, bạn phải nhập lại mới dùng tiếp được.</string>
+	<key>rate_d</key>
+	<string>⚠️ Mức FPS yêu cầu. Không đổi tần số thật của màn 60Hz; nóng hơn.</string>
+	<key>reportReduceMotion</key>
+	<string>Báo giảm chuyển động</string>
+	<key>reportReduceMotion_d</key>
+	<string>Báo cho app rằng hệ thống đang bật Giảm chuyển động, để app tự bỏ bớt hiệu ứng nặng của chính nó.</string>
+	<key>reportReduceTransparency</key>
+	<string>Báo giảm trong suốt</string>
+	<key>reportReduceTransparency_d</key>
+	<string>Tương tự, báo app rằng hệ thống đang giảm hiệu ứng trong suốt/mờ.</string>
+	<key>reset</key>
+	<string>Khôi phục mặc định</string>
+	<key>safe</key>
+	<string>🛡 An toàn</string>
+	<key>safeRate</key>
+	<string>Pin dưới 50% bỏ mức FPS</string>
+	<key>safeRate_d</key>
+	<string>Trở về mặc định</string>
+	<key>safenet_clear</key>
+	<string>Xoá</string>
+	<key>safenet_empty</key>
+	<string>Chưa có gì được ghi. Mục này chỉ có nội dung sau khi SafeNet từng phải tắt một mục nguy hiểm vì app bị crash, hoặc khi mã kích hoạt bị xoá vì An toàn kép đang tắt.</string>
+	<key>safenet_log</key>
+	<string>Nhật ký SafeNet</string>
+	<key>smooth</key>
+	<string>Làm mượt</string>
+	<key>storageSafe</key>
+	<string>An toàn bộ nhớ trống</string>
+	<key>storageSafe_d</key>
+	<string>Dưới 1GB trống, iOS thường đã bận dọn cache — tự tắt mục nguy hiểm để đỡ chồng tải.</string>
+	<key>timeLimit</key>
+	<string>Giới hạn 30 phút</string>
+	<key>timeLimit_d</key>
+	<string>Tự tắt mục nguy hiểm</string>
+	<key>triple</key>
+	<string>Bộ đệm Metal x3</string>
+	<key>triple_d</key>
+	<string>Đều khung hơn, trễ hơn</string>
+	<key>w1</key>
+	<string>Khoá cứng FPS ép màn vẽ đúng một mức bạn chọn, bỏ hết mọi điều chỉnh tự động của iOS. Máy sẽ nóng hơn, hao pin nhanh hơn rõ rệt, đặc biệt khi chơi game nặng hoặc dùng lâu.</string>
+	<key>w2</key>
+	<string>Vì bị ép cứng, ứng dụng có thể giật hình, treo vài giây, hoặc khiến SpringBoard phải khởi động lại (respring) nếu không theo kịp. Dữ liệu đang nhập dở ở app khác có thể mất khi respring xảy ra.</string>
+	<key>w3</key>
+	<string>Mục này không nằm trong vùng Theos/Apple hỗ trợ chính thức, không ai bảo đảm an toàn pin hay phần cứng về lâu dài. Bạn là người quyết định bật nó và tự chịu mọi rủi ro phát sinh. Bạn có chắc muốn tiếp tục không?</string>
+	<key>w4</key>
+	<string>Gõ đúng cụm từ bên dưới để xác nhận lần cuối rằng bạn đã đọc và hiểu rủi ro. Gõ sai hoặc bỏ trống sẽ quay lại từ cảnh báo đầu tiên.
+
+%@</string>
+	<key>warn</key>
+	<string>Cảnh báo</string>
+</dict>
+</plist>

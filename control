@@ -1,0 +1,9 @@
+Package: com.taojb.smoothx
+Name: SmoothX
+Version: 0.0.5
+Architecture: iphoneos-arm
+Description: Smooth, FPS and thermal tweak
+Author: taojb
+Maintainer: taojb
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)

@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>aniso</key>
+	<string>⚠️ Анизотропия 16x</string>
+	<key>aniso_d</key>
+	<string>Больше нагрев GPU</string>
+	<key>appleThermal</key>
+	<string>Учитывать нагрев iOS</string>
+	<key>appleThermal_d</key>
+	<string>Отключает опасное</string>
+	<key>autoLock</key>
+	<string>Всегда блокировать</string>
+	<key>autoLock_d</key>
+	<string>Отменяет «не гасить»</string>
+	<key>awake</key>
+	<string>Не гасить экран</string>
+	<key>awake_d</key>
+	<string>Без блокировки</string>
+	<key>boostGCD</key>
+	<string>⚠️ Ускорить GCD</string>
+	<key>boostGCD_d</key>
+	<string>Игнорирует приоритеты</string>
+	<key>boostQueues</key>
+	<string>⚠️ Ускорить задачи</string>
+	<key>boostQueues_d</key>
+	<string>Больше CPU и нагрев</string>
+	<key>callSafe</key>
+	<string>Безопасность во время звонка</string>
+	<key>callSafe_d</key>
+	<string>Во время звонка отключает опасные переключатели — незачем нагружать графику, если вы не играете.</string>
+	<key>cancel</key>
+	<string>Отмена</string>
+	<key>cap30</key>
+	<string>Лимит 30 FPS</string>
+	<key>cap30_d</key>
+	<string>Меньше нагрев</string>
+	<key>chargeSafe</key>
+	<string>Защита при зарядке</string>
+	<key>chargeSafe_d</key>
+	<string>Отключает опасное</string>
+	<key>confirm_phrase</key>
+	<string>Я ПОНИМАЮ РИСК</string>
+	<key>continuous</key>
+	<string>⚠️ Непрерывный Metal</string>
+	<key>continuous_d</key>
+	<string>Нагрев и расход</string>
+	<key>coolState</key>
+	<string>Сообщать «холодно»</string>
+	<key>coolState_d</key>
+	<string>Полная графика</string>
+	<key>customHz</key>
+	<string>Свой Hz</string>
+	<key>customHz_d</key>
+	<string>Переопределяет выбор выше, 30-120. Экран 60 Гц не меняется.</string>
+	<key>danger</key>
+	<string>⚠️ Опасно</string>
+	<key>dimHot</key>
+	<string>Тускнеть при нагреве</string>
+	<key>dimHot_d</key>
+	<string>До 40%</string>
+	<key>enabled</key>
+	<string>Включить</string>
+	<key>enabled_d</key>
+	<string>Главный переключатель</string>
+	<key>expert</key>
+	<string>⛔ Экспертный лок FPS</string>
+	<key>expert_d</key>
+	<string>Не трогайте, если вы не эксперт. Нажмите снова для отключения.</string>
+	<key>expert_off</key>
+	<string>Экспертный режим выключен.</string>
+	<key>faceDownSafe</key>
+	<string>Безопасность экраном вниз</string>
+	<key>faceDownSafe_d</key>
+	<string>Когда телефон лежит экраном вниз (хуже отвод тепла), отключает опасные переключатели.</string>
+	<key>fastAnim</key>
+	<string>Быстрая анимация</string>
+	<key>fastAnim_d</key>
+	<string>В 1,6 раза</string>
+	<key>fastScroll</key>
+	<string>Быстрая остановка</string>
+	<key>fastScroll_d</key>
+	<string>Прокрутка короче</string>
+	<key>fastWindow</key>
+	<string>⚠️ Окна 2x</string>
+	<key>fastWindow_d</key>
+	<string>Возможны сбои видео</string>
+	<key>force60</key>
+	<string>60 FPS</string>
+	<key>force60_d</key>
+	<string>Нагрев и расход</string>
+	<key>forceHDR</key>
+	<string>⚠️ Принудительный HDR/широкий цвет</string>
+	<key>forceHDR_d</key>
+	<string>Принудительно переводит слой Metal в рендеринг HDR/широкого цветового охвата, даже если приложение этого не запрашивало. Заметно больше нагружает GPU и контроллер экрана.</string>
+	<key>guard</key>
+	<string>Защита от нагрева</string>
+	<key>guard_d</key>
+	<string>39°C снижает, 32°C возвращает</string>
+	<key>highQoS</key>
+	<string>⚠️ Макс. приоритет потоков</string>
+	<key>highQoS_d</key>
+	<string>Нагрев, расход, рывки</string>
+	<key>hold</key>
+	<string>УДЕРЖИВАЙТЕ 3 СЕК
+(смахните для отмены)</string>
+	<key>hotLock</key>
+	<string>Сон при нагреве</string>
+	<key>hotLock_d</key>
+	<string>Разрешает блокировку</string>
+	<key>key</key>
+	<string>Ключ активации</string>
+	<key>key_d</key>
+	<string>Есть только у владельца проекта. Не делитесь.</string>
+	<key>key_d3</key>
+	<string>Три уровня: обычный ключ (напоминает каждые 30 мин), Premium (без напоминаний, только маленькая заметка при открытии страницы) и Admin (полностью без уведомлений). Только у владельца проекта.</string>
+	<key>killThermal</key>
+	<string>Отключить CLTMv2</string>
+	<key>killThermal_d</key>
+	<string>ОПАСНО: вред батарее</string>
+	<key>lowBatt</key>
+	<string>Защита батареи</string>
+	<key>lowBatt40</key>
+	<string>Батарея ниже 40%</string>
+	<key>lowBatt40_d</key>
+	<string>Отключает опасное</string>
+	<key>lowBatt_d</key>
+	<string>Ниже 20% отключает опасное</string>
+	<key>lowRes</key>
+	<string>Снизить разрешение рендера</string>
+	<key>lowRes_d</key>
+	<string>Рендерит с чуть более низким разрешением (максимум 85%). Заметно плавнее на слабом железе вроде 6s/7, в обмен на чуть более мягкие края. Предупреждение не нужно — не добавляет нагрева или риска.</string>
+	<key>lpmSafe</key>
+	<string>Защита энергосбережения</string>
+	<key>lpmSafe_d</key>
+	<string>Отключает опасное</string>
+	<key>main</key>
+	<string>Общие</string>
+	<key>manualResume</key>
+	<string>Оставаться выключенным до моего включения</string>
+	<key>manualResume_d</key>
+	<string>Обычно после остывания защита от нагрева тихо возвращает опасные функции. Включите это, чтобы они оставались выключенными: нужно вручную выключить и включить главный переключатель.</string>
+	<key>maxBright</key>
+	<string>Макс. яркость</string>
+	<key>maxBright_d</key>
+	<string>Нагрев и расход</string>
+	<key>maxConcurrency</key>
+	<string>⚠️ Максимальная параллельность</string>
+	<key>maxConcurrency_d</key>
+	<string>Каждой очереди операций разрешается работать в 4 раза больше параллельных потоков, чем ядер CPU, вместо выбора самого приложения. Сильная нагрузка на CPU и нагрев.</string>
+	<key>nativeRender</key>
+	<string>⚠️ Родной рендер</string>
+	<key>nativeRender_d</key>
+	<string>Нагрузка GPU, возможны вылеты</string>
+	<key>nativeScale</key>
+	<string>Родное разрешение</string>
+	<key>nativeScale_d</key>
+	<string>Тяжелее рендер</string>
+	<key>need_key</key>
+	<string>Нужен верный ключ активации. Спросите taojb.</string>
+	<key>nightSafe</key>
+	<string>Ночная безопасность</string>
+	<key>nightSafe_d</key>
+	<string>С полуночи до 6 утра автоматически отключает все опасные переключатели — на случай, если телефон заряжается всю ночь без присмотра.</string>
+	<key>noAnim</key>
+	<string>Без анимации</string>
+	<key>noAnim_d</key>
+	<string>Возможны сбои</string>
+	<key>noBlur</key>
+	<string>Без размытия</string>
+	<key>noBlur_d</key>
+	<string>Меньше нагрузки</string>
+	<key>noBounce</key>
+	<string>Без отскока</string>
+	<key>noBounce_d</key>
+	<string>Чёткая прокрутка</string>
+	<key>noHaptic</key>
+	<string>Без вибрации</string>
+	<key>noHaptic_d</key>
+	<string>Нет отклика</string>
+	<key>noIndicator</key>
+	<string>Скрыть полосы</string>
+	<key>noIndicator_d</key>
+	<string>Без индикаторов</string>
+	<key>noLPM</key>
+	<string>Скрыть энергосбережение</string>
+	<key>noLPM_d</key>
+	<string>Приложения не видят</string>
+	<key>noMotion</key>
+	<string>Без параллакса</string>
+	<key>noMotion_d</key>
+	<string>Без наклона</string>
+	<key>noPause</key>
+	<string>⚠️ Не ставить на паузу</string>
+	<key>noPause_d</key>
+	<string>Постоянный рендер</string>
+	<key>noShadow</key>
+	<string>Без теней</string>
+	<key>noShadow_d</key>
+	<string>Меньше отрисовки</string>
+	<key>noTransition</key>
+	<string>Мгновенные страницы</string>
+	<key>noTransition_d</key>
+	<string>Без перехода</string>
+	<key>noVsync</key>
+	<string>⚠️ Отключить вертикальную синхронизацию</string>
+	<key>noVsync_d</key>
+	<string>Отправляет кадры прямо в драйвер экрана на уровне Metal, пропуская vsync. GPU рендерит без пауз — самый горячий пункт здесь, возможны разрывы изображения.</string>
+	<key>ok</key>
+	<string>Включить</string>
+	<key>premium_note</key>
+	<string>✓ Ключ Premium — без напоминаний</string>
+	<key>pulseGuard</key>
+	<string>🛡 Двойная защита (обязательна)</string>
+	<key>pulseGuard_confirm</key>
+	<string>Включение делает две вещи: (1) пока включена экспертная блокировка FPS, экран плавно темнеет и светлеет с циклом ~4 секунды — это напоминание, что режим активен, а НЕ быстрое мигание; (2) активирует SafeNet: если приложение падает при включённых опасных переключателях, SmoothX отключает именно те, что были активны в этот момент, и записывает это в журнал, не трогая остальное.
+
+Это должно быть включено для использования экспертной блокировки FPS.</string>
+	<key>pulseGuard_d</key>
+	<string>Обязательно при включённой экспертной блокировке FPS. Выключение во время активной блокировки удалит ваш ключ активации — потребуется ввести его снова.</string>
+	<key>rate_d</key>
+	<string>⚠️ Запрос FPS. Экран 60 Гц не меняется.</string>
+	<key>reportReduceMotion</key>
+	<string>Сообщать об уменьшении движения</string>
+	<key>reportReduceMotion_d</key>
+	<string>Сообщает приложениям, что включено уменьшение движения, чтобы они сами отключали свои тяжёлые эффекты.</string>
+	<key>reportReduceTransparency</key>
+	<string>Сообщать об уменьшении прозрачности</string>
+	<key>reportReduceTransparency_d</key>
+	<string>То же самое — для приложений, проверяющих уменьшение прозрачности/размытия.</string>
+	<key>reset</key>
+	<string>Сброс</string>
+	<key>safe</key>
+	<string>🛡 Защита</string>
+	<key>safeRate</key>
+	<string>Сброс FPS ниже 50%</string>
+	<key>safeRate_d</key>
+	<string>Значение по умолчанию</string>
+	<key>safenet_clear</key>
+	<string>Очистить</string>
+	<key>safenet_empty</key>
+	<string>Пока ничего не записано. Здесь появятся записи, когда SafeNet отключит опасный переключатель после сбоя или когда ключ будет удалён из-за выключенной двойной защиты.</string>
+	<key>safenet_log</key>
+	<string>Журнал SafeNet</string>
+	<key>smooth</key>
+	<string>Плавность</string>
+	<key>storageSafe</key>
+	<string>Безопасность хранилища</string>
+	<key>storageSafe_d</key>
+	<string>Когда свободно меньше 1 ГБ, iOS обычно уже занята очисткой кэша — отключает опасные переключатели, чтобы не добавлять нагрузку.</string>
+	<key>timeLimit</key>
+	<string>Лимит 30 минут</string>
+	<key>timeLimit_d</key>
+	<string>Выключает опасное</string>
+	<key>triple</key>
+	<string>Тройной буфер</string>
+	<key>triple_d</key>
+	<string>Ровнее, но задержка</string>
+	<key>w1</key>
+	<string>Блокировка FPS заставляет экран работать на одной выбранной частоте, отменяя все автонастройки iOS. Ожидайте заметный нагрев и более быстрый расход батареи, особенно в тяжёлых играх.</string>
+	<key>w2</key>
+	<string>Из-за принудительного режима приложения могут тормозить, зависать на секунды или вызвать перезапуск SpringBoard (respring). Несохранённые данные в других приложениях могут при этом потеряться.</string>
+	<key>w3</key>
+	<string>Это выходит за рамки официальной поддержки Theos или Apple — никто не гарантирует безопасность батареи или железа в долгосрочной перспективе. Включать это — ваше решение, и все последствия тоже. Вы уверены, что хотите продолжить?</string>
+	<key>w4</key>
+	<string>Введите фразу ниже точно — это финальное подтверждение, что вы прочитали и поняли риск. Ошибка или пустое поле вернут вас к первому предупреждению.
+
+%@</string>
+	<key>warn</key>
+	<string>Внимание</string>
+</dict>
+</plist>
