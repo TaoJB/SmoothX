@@ -1,53 +1,72 @@
+
 name: Build SmoothX (Rootless & RootHide)
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   pull_request:
   workflow_dispatch:
 
 jobs:
   build:
-    name: Build .deb
+    name: Build SmoothX DEB
     runs-on: macos-latest
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          submodules: recursive   # 很多 Theos 项目依赖子模块，必须拉取
+          submodules: recursive
 
       - name: Setup GNU Make
-        run: echo "$(brew --prefix)/opt/make/libexec/gnubin" >> $GITHUB_PATH
+        run: |
+          echo "$(brew --prefix)/opt/make/libexec/gnubin" >> "$GITHUB_PATH"
 
-      - name: Cache Theos
-        id: cache
-        uses: actions/cache@v4
-        with:
-          path: ${{ github.workspace }}/theos
-          key: ${{ runner.os }}-theos-${{ hashFiles('.github/workflows/build.yml') }}
-
-      - name: Prepare Theos (RootHide fork)
-        if: steps.cache.outputs.cache-hit != 'true'
+      - name: Prepare Theos
         uses: huami1314/theos-action@main
 
-      - name: Build Rootless .deb
+      - name: Verify build environment
         run: |
+          echo "THEOS=$THEOS"
+          make --version
+          test -d "$THEOS/makefiles"
+          test -d "$THEOS/sdks"
+
+      - name: Build Rootless
+        run: |
+          rm -rf packages
           mkdir -p packages
           make clean
-          make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless -j$(sysctl -n hw.ncpu)
+          make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless -j"$(sysctl -n hw.ncpu)"
 
-      - name: Build RootHide .deb
+          mkdir -p artifacts/rootless
+          find packages -name "*.deb" -exec cp {} artifacts/rootless/ \;
+          test -n "$(find artifacts/rootless -name '*.deb' -print -quit)"
+
+      - name: Build RootHide
         run: |
           make clean
-          make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=roothide -j$(sysctl -n hw.ncpu)
+          make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=roothide -j"$(sysctl -n hw.ncpu)"
 
-      - name: List built packages
-        run: find ${{ github.workspace }} -name "*.deb" -type f
+          mkdir -p artifacts/roothide
+          find packages -name "*.deb" -exec cp {} artifacts/roothide/ \;
+          test -n "$(find artifacts/roothide -name '*.deb' -print -quit)"
 
-      - name: Upload .deb artifacts
+      - name: Verify packages
+        run: |
+          find artifacts -name "*.deb" -type f -print
+          find artifacts -name "*.deb" -type f | grep -q .
+
+      - name: Upload Rootless
         uses: actions/upload-artifact@v4
         with:
-          name: SmoothX-debs
-          path: |
-            **/*.deb
+          name: SmoothX-Rootless
+          path: artifacts/rootless/*.deb
+          if-no-files-found: error
+
+      - name: Upload RootHide
+        uses: actions/upload-artifact@v4
+        with:
+          name: SmoothX-RootHide
+          path: artifacts/roothide/*.deb
           if-no-files-found: error
